@@ -1,0 +1,2 @@
+acc 1001 checking $2500.
+acc 1002 savings  $10000.
