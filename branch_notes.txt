@@ -1,0 +1,3 @@
+A commit = saved version of my files.
+A branch = name tag pointing to a commit.
+A merge = brings one branch's work into another.
